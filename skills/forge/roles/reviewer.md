@@ -39,6 +39,7 @@ Review the draft plan (including any cross-slice `## UX/UI design` / `## Design`
 - What does the demo require that no slice builds?
 - Which slice does the demo not need?
 - Is the largest unknown scheduled early enough?
+- Are any slices overly granular or tightly coupled and better merged into one cohesive slice?
 - Which flag (`ui`, `design`, `test-first`, `invariant`) is missing or unnecessary?
 
 **Return:** Review comment.

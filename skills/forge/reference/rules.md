@@ -8,7 +8,7 @@ Shared rules for the orchestrator and all subagents. `.agents/forge.md` and proj
 - Reuse stdlib and existing dependencies first (read their source, not only README). Write custom code only when they do not fit, and state why in the PR.
 - Add an abstraction at its second real use, never before; a single-implementation interface needs a design rationale.
 - If `Released` is `no`, delete obsolete code (no deprecations, migration shims, or commented-out code). If `yes`, keep compatibility unless the issue says otherwise.
-- Keep PRs reviewable in one sitting (~400 changed non-test lines max); split larger work or justify the size.
+- Keep each PR focused on one cohesive change reviewable in one sitting; split larger work or justify the size.
 - Fix root causes—never wrap unexplained failures in guards, retries, or special cases.
 - Before adding a prompt rule or guard for a model mistake, verify a strong model makes the same mistake; do not work around weak models.
 - Change only what the issue needs; return unrelated defects or future needs as proposed new issues—never in the diff or `TODO`s.

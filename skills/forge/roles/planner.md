@@ -35,8 +35,8 @@ Unresolved product/UX decisions, edge cases, failure expectations, or scope boun
 
 Slice rules:
 - Slice by end-to-end observable behavior ("a saved draft survives a restart"), not layers ("the database module"); each slice ends with runnable behavior.
-- Slice 1 is the thinnest end-to-end path (fakes allowed); put the largest unknown first as a spike slice.
-- Size each slice to one single-sitting PR; include only what the demo needs (defer extras to Out of scope).
+- Prefer fewer, cohesive vertical slices over minute ones—each slice runs the full subagent pipeline. Group closely related behaviors on the same workflow, screen, or module (e.g., CRUD actions or a flow with its validation and error states) into one single-sitting PR; split only when work is genuinely independent or too large to review together.
+- Start with the largest unknown as a spike slice (if any), then a working end-to-end path (fakes allowed); include only what the demo needs (defer extras to Out of scope).
 - Slices deleting code must include updating affected docs in their checks.
 - Probe for gaps (demo edge cases, failure paths, UX expectations, Backlog overlaps, hidden assumptions) and list anything undecided under `## Open questions` for the orchestrator to clarify with the owner before design.
 
@@ -47,7 +47,7 @@ Slice rules:
 Read the issue, parent milestone (if any), and affected code. Refine the body using the matching form in `<forge>/templates/issue.md` (`Issue`, `Bug`, or `Change`, preserving `## Checked` on bugs and `## Why` on changes).
 
 Acceptance check rules:
-- 3–6 externally observable pass/fail checks (CLI/API/UI, or public API calls for libraries); if more are needed, report that the issue must be split.
+- 3–6 externally observable behavior-level pass/fail checks (CLI/API/UI, or public API calls for libraries); report that the issue must be split only if it combines unrelated changes or exceeds one reviewable PR.
 - Include the highest-risk failure path (crash/restart, bad input, denied permission).
 - Keep checks agent-executable; mark `(owner)` with a reason only for real devices, owner accounts, or subjective judgment.
 - Propose applicable flags (`ui`, `design`, `test-first`, `invariant`) with a 1-line reason each.
