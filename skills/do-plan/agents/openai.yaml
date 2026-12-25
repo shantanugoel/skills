@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-plan"
+  short_description: "Plan idea/feature/milestone into docs & sub-issues (--reviewer, --kickoff, --ui, --no-issues)"
+policy:
+  allow_implicit_invocation: false
