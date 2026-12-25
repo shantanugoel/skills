@@ -7,7 +7,7 @@ skills.
 | --- | --- |
 | [do-pr](skills/do-pr/SKILL.md) | Review a PR with a pragmatic cross-model second opinion, post required-only human feedback, watch for updates, or take over and merge while preserving author credit. |
 | [do-triage](skills/do-triage/SKILL.md) | Read-only investigation of an issue, plan, user report, or screenshot with a second opinion; optionally drafts a human reply, files a bug, or splits into sub-issues. |
-| [do-fix](skills/do-fix/SKILL.md) | Root-cause, plan, review, fix, test, and land one or more issues in isolated worktrees with cross-model reviews. |
+| [do-issue](skills/do-issue/SKILL.md) | Plan, review, build, test, and land a single issue (bug or feature), a batch of issues, or an umbrella/epic issue with sub-issues in isolated worktrees with cross-model reviews. |
 | [do-audit](skills/do-audit/SKILL.md) | Deep codebase (`slop`), `tests-ci`, `agent-docs`, or `workflow` audit in a fresh worktree into reviewed stacked PRs (never auto-merged). |
 | [do-qa](skills/do-qa/SKILL.md) | End-user QA sweep across browsers, CLI, apps, Docker, plugins, and linked OS environments with a severity-ranked bug table. |
 | [do-release](skills/do-release/SKILL.md) | Verify changelog and contributor credits, bump version, tag and watch CI/release workflows, and optionally draft a launch post. |
@@ -40,7 +40,7 @@ Explicitly invoked maintainer workflow skills (`disable-model-invocation: true`)
 | --- | --- |
 | `do-pr <PR>` | `--reviewer <model>`, `--report-only`, `--deep`, `--takeover`, `--no-watch` |
 | `do-triage <issue or report>` | `--reviewer <model>`, `--draft-reply`, `--file-issue`, `--split` |
-| `do-fix <issue(s)>` | `--reviewer <model>`, `--pr-only`, `--merge`, `--linux`, `--no-browser` |
+| `do-issue <issue(s) or epic>` | `--reviewer <model>`, `--subagents`, `--pr-only`, `--merge`, `--linux`, `--no-browser`, `--final-qa` |
 | `do-audit <slop\|tests-ci\|agent-docs\|workflow>` | `--reviewer <model>`, `--stacked`, `--report-only` |
 | `do-qa [version or scope]` | `--surfaces <list>`, `--linux`, `--reviewer <model>`, `--fix-blockers` |
 | `do-release <version>` | `--dry-run`, `--tweet`, `--cleanup` |

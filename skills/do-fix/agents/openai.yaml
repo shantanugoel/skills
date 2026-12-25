@@ -1,5 +1,0 @@
-interface:
-  display_name: "do-fix"
-  short_description: "Fix one or more issues end-to-end in worktrees with second-opinion review"
-policy:
-  allow_implicit_invocation: false

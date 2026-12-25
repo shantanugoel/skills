@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-issue"
+  short_description: "Execute a single issue, batch, or epic end-to-end in worktrees with review"
+policy:
+  allow_implicit_invocation: false
