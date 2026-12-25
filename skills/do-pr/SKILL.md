@@ -33,7 +33,7 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"with opus"`, `"
    - If running tests or inspecting locally, use an isolated PR worktree (or the repo's worktree script) and throwaway data—never dirty the main checkout or touch live user data.
    - Only approve pending external CI runs after reading the diff for untrusted/unsafe workflow or build changes.
 3. **Get a pragmatic second opinion.** Delegate a review of the PR and your initial findings to `--reviewer` (in T3 Code, call `orchestrator_capabilities` once and use `delegate_task`; otherwise use native subagents).
-   - Ask the reviewer to judge real bugs, regressions, security/data risks, and long-term maintenance cost—and skip style nits or speculative refactoring.
+   - Ask the reviewer to judge real bugs, regressions, security/data risks, maintenance cost, and AI slop (ticket/PR-numbered names or test files, diff-narration comments, reinvented repo helpers, silent fallbacks, weakened/tautological tests, drive-by churn)—skipping style nits and speculative refactoring.
    - Evaluate the reviewer's findings critically; verify disputed points against the code before deciding.
 4. **Apply the required-only bar.**
    - **No "optional" changes.** Every finding is either required before merge or dropped.

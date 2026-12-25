@@ -13,8 +13,8 @@ If invoked with no arguments or `--help`, show this syntax, the Targets table, a
 
 | Target | Focus |
 | --- | --- |
-| `slop` | Hunt dead code, duplicated logic, over-abstracted wrappers, unused exports, and AI-generated cruft. Delete or simplify while preserving behavior. |
-| `tests-ci` | Purge slow, flaky, low-value fluff tests; keep and fix real regression tests. Profile CI and make it faster/cheaper via caching, parallelism, splitting, and removing redundant work without losing real coverage. |
+| `slop` | Hunt dead code, duplicated/reinvented helpers, single-use wrappers, unused exports, ticket/PR-numbered names, diff-narration comments, dead compat shims, and silent error-swallowing fallbacks. Delete or simplify while preserving behavior. |
+| `tests-ci` | Purge slow, flaky, mock-only, or weak-assertion fluff tests; consolidate ticket/PR-numbered test files/names into behavior-grouped suites; keep and fix real regression tests. Profile CI and make it faster/cheaper via caching, parallelism, splitting, and removing redundant work without losing real coverage. |
 | `agent-docs` | Audit repository agent instruction files (`AGENTS.md`, `CLAUDE.md`, rules, templates). Delete wrong, outdated, contradictory, or bloated rules and bring them into sync. |
 | `workflow` | Audit recent agent usage history and repo tooling for serial bottlenecks, collisions, and slow or repeated manual steps. Fix tooling and structure so parallel agents run cleanly and fast. |
 
@@ -48,5 +48,5 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"review with ast
    - Run the full relevant test/check suite after each group (never weaken real test coverage to make tests faster).
 5. **Cross-model review & PRs.**
    - Get a pragmatic review of the changes from `--reviewer` and fix required findings.
-   - Open clean PR(s) (stacked if dependent) with concrete before/after metrics (lines removed, CI/test timings, bottlenecks fixed).
+   - Open clean PR(s) (stacked if dependent) with concrete before/after metrics computed via commands/scripts—never estimated (lines removed, CI/test timings, bottlenecks fixed).
    - **Do not merge** unless the owner explicitly asks. Report PR URLs, check status, and anything not verified.

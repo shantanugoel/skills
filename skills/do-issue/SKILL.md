@@ -37,16 +37,16 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"review with ast
    - Group tightly coupled issues only when splitting makes no sense; otherwise ship one issue per PR.
    - For unfamiliar external formats, specs, or APIs, research references first and test with synthetic fixtures (never commit or reference personal data files).
 3. **Execute one issue at a time in an isolated worktree** (branched off latest `origin/<default-branch>`):
-   - **Understand & plan:** For bugs, trace the true root cause; for features, design the minimal, clean architecture and UX/UI so the product stays simple and maintainable.
+   - **Understand & plan:** For bugs, reproduce the failure and trace the true root cause; for features, design the minimal, clean architecture and UX/UI so the product stays simple and maintainable. Verify non-trivial calculations or edge-case logic by running a quick script/command, not mental math.
    - **Plan/design review:** Consult `--reviewer` pragmatically (via `delegate_task` in T3 Code after `orchestrator_capabilities`, or native subagents) before coding. Resolve real issues; skip scope creep.
-   - **Implement:** Make the smallest clean change that satisfies the issue without regressions. When orchestrating with subagents (`--subagents` or umbrella issues), delegate well-scoped research, implementation, and testing tasks (in parallel when independent) and keep the main thread focused on coordination and quality.
+   - **Implement:** Make the smallest clean change without drive-by edits. Reuse existing repo utilities/patterns; name and organize files, symbols, and tests by domain/behavior (never issue or PR numbers). Avoid diff-narration comments, dead/compat cruft, speculative wrappers, and silent error-swallowing fallbacks. When orchestrating with subagents (`--subagents` or umbrella issues), delegate well-scoped research, implementation, and testing tasks (in parallel when independent) and keep the main thread focused on coordination and quality.
    - **Test thoroughly:**
-     - Add tests only where they catch real regressions—no fluff or mock-only tests.
+     - Add tests only where they catch real regressions—extend existing behavior-grouped test files, assert real outcomes (not mocks or tautologies), and never weaken existing assertions to go green.
      - Run the repo's check/test suite.
      - Unless `--no-browser` or purely headless, verify as a real end user (real browser/CLI/app against throwaway data).
      - If `--linux` or `--env <label>` is set, check `t3_environment_links`, push the branch so the remote host can fetch it, and delegate the remote verification pass via `delegate_task` with `target.environmentId`.
    - **Code review:** Get a final pragmatic diff review from `--reviewer` and fix required findings.
-   - **Ship:** Update `CHANGELOG.md` if user-facing (crediting external reporters when known), open a PR following the repo template, and wait for CI.
+   - **Ship:** Update `CHANGELOG.md` if user-facing (crediting external reporters when known), open a concise, factual PR following the repo template (state only what you actually ran/verified), and wait for CI.
      - If `--merge` (default): merge once CI is green and verify the issue closes before starting the next issue.
      - If `--pr-only`: leave the PR open and report its URL and status.
 4. **Finish umbrella / batch and clean up.**
