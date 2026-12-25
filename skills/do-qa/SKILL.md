@@ -1,12 +1,13 @@
 ---
 name: do-qa
-description: "Act as a real end user to test an application end-to-end across browsers, CLI, apps, Docker, plugins, and linked OS environments, then deliver a severity-ranked bug table. Use only when the owner explicitly invokes it, for example /do-qa, $do-qa, /skill:do-qa or \"do-qa 0.6.0\"."
+description: "Real end-user QA sweep across surfaces and linked OSes with severity bug table. Options: --surfaces, --linux/--env, --reviewer, --fix-blockers. Use only when explicitly invoked (/do-qa, $do-qa, /skill:do-qa)."
 disable-model-invocation: true
 ---
 
 # do-qa
 
 Syntax: `do-qa [version, branch, or scope] [options]`
+If invoked with `--help` or `help`, show this syntax and the Options table and stop.
 
 ## Options
 

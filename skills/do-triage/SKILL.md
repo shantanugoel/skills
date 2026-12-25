@@ -1,12 +1,13 @@
 ---
 name: do-triage
-description: "Read-only investigation of an issue, contributor plan, user bug report, or screenshot with a pragmatic cross-model second opinion. Optionally drafts a human reply, files a bug, or splits into sub-issues. Use only when the owner explicitly invokes it, for example /do-triage, $do-triage, /skill:do-triage or \"do-triage 123\"."
+description: "Read-only issue, plan, user report, or screenshot triage with second opinion. Options: --reviewer, --draft-reply, --file-issue, --split. Use only when explicitly invoked (/do-triage, $do-triage, /skill:do-triage)."
 disable-model-invocation: true
 ---
 
 # do-triage
 
 Syntax: `do-triage <issue #, URL, user report, or screenshot> [options]`
+If invoked with no arguments or `--help`, show this syntax and the Options table and stop.
 
 ## Options
 

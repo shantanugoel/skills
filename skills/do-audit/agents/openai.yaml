@@ -1,5 +1,5 @@
 interface:
   display_name: "do-audit"
-  short_description: "Deep slop, tests/CI, agent-docs, or workflow audit into reviewed PRs"
+  short_description: "Repo audit: slop|tests-ci|agent-docs|workflow (--reviewer, --stacked, --report-only)"
 policy:
   allow_implicit_invocation: false

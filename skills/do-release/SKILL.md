@@ -1,12 +1,13 @@
 ---
 name: do-release
-description: "Verify changelog and contributor credits, bump version, tag and watch CI/release workflows, and optionally draft a concise human launch post. Use only when the owner explicitly invokes it, for example /do-release, $do-release, /skill:do-release or \"do-release 0.7.0\"."
+description: "Audit changelog/credits, bump version, tag and watch release CI. Options: --dry-run, --tweet, --cleanup. Use only when explicitly invoked (/do-release, $do-release, /skill:do-release)."
 disable-model-invocation: true
 ---
 
 # do-release
 
 Syntax: `do-release <version> [options]`
+If invoked with no arguments or `--help`, show this syntax and the Options table and stop.
 
 ## Options
 

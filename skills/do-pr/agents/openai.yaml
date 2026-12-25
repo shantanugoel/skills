@@ -1,5 +1,5 @@
 interface:
   display_name: "do-pr"
-  short_description: "Pragmatic PR review, second opinion, watch loop, and merge"
+  short_description: "PR review/merge (--reviewer, --report-only, --deep, --takeover, --no-watch)"
 policy:
   allow_implicit_invocation: false

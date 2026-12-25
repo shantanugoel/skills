@@ -1,12 +1,13 @@
 ---
 name: do-audit
-description: "Run a focused codebase, test/CI, agent-docs, or agent-workflow audit in a fresh worktree using parallel subagents, cross-model review, and stacked PRs without auto-merging. Use only when the owner explicitly invokes it, for example /do-audit, $do-audit, /skill:do-audit or \"do-audit slop\"."
+description: "Run a slop, tests-ci, agent-docs, or workflow audit into reviewed PRs (no auto-merge). Options: --reviewer, --stacked, --report-only, --pr-only. Use only when explicitly invoked (/do-audit, $do-audit, /skill:do-audit)."
 disable-model-invocation: true
 ---
 
 # do-audit
 
 Syntax: `do-audit <slop | tests-ci | agent-docs | workflow | custom focus> [options]`
+If invoked with no arguments or `--help`, show this syntax, the Targets table, and the Options table, then stop.
 
 ## Targets
 

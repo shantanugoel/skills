@@ -1,12 +1,13 @@
 ---
 name: do-pr
-description: "Review a pull request with a pragmatic cross-model second opinion, post concise human-sounding feedback with no optional nits, watch for updates, or take over and land it preserving author credit. Use only when the owner explicitly invokes it, for example /do-pr, $do-pr, /skill:do-pr or \"do-pr 123\"."
+description: "Review/merge a PR with cross-model review, required-only human feedback, and watch loop. Options: --reviewer, --report-only, --deep, --takeover, --no-watch. Use only when explicitly invoked (/do-pr, $do-pr, /skill:do-pr)."
 disable-model-invocation: true
 ---
 
 # do-pr
 
 Syntax: `do-pr <PR # or URL> [options]`
+If invoked with no arguments or `--help`, show this syntax and the Options table and stop.
 
 ## Options
 

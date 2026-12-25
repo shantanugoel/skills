@@ -1,5 +1,5 @@
 interface:
   display_name: "do-triage"
-  short_description: "Read-only issue/report triage and fix planning with second opinion"
+  short_description: "Read-only triage (--reviewer, --draft-reply, --file-issue, --split)"
 policy:
   allow_implicit_invocation: false

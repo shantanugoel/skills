@@ -1,12 +1,13 @@
 ---
 name: do-issue
-description: "Plan, review, build, test, and land a single issue (bug or feature), a batch of issues, or an umbrella/epic issue with sub-issues in isolated worktrees with cross-model reviews. Use only when the owner explicitly invokes it, for example /do-issue, $do-issue, /skill:do-issue or \"do-issue 210\"."
+description: "Execute a single issue, batch, or umbrella/epic issue end-to-end in worktrees with review. Options: --reviewer, --subagents, --pr-only, --merge, --linux/--env, --no-browser, --final-qa. Use only when explicitly invoked (/do-issue, $do-issue, /skill:do-issue)."
 disable-model-invocation: true
 ---
 
 # do-issue
 
 Syntax: `do-issue <issue #(s), range, umbrella issue, or thread ref> [options]`
+If invoked with no arguments or `--help`, show this syntax and the Options table and stop.
 
 ## Options
 

@@ -1,5 +1,5 @@
 interface:
   display_name: "do-release"
-  short_description: "Audit changelog/credits, cut a release, and watch CI to publish"
+  short_description: "Cut a release & audit credits (--dry-run, --tweet, --cleanup)"
 policy:
   allow_implicit_invocation: false
