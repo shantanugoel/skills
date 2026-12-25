@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-release"
+  short_description: "Audit changelog/credits, cut a release, and watch CI to publish"
+policy:
+  allow_implicit_invocation: false

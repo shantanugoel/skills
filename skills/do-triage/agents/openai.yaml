@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-triage"
+  short_description: "Read-only issue/report triage and fix planning with second opinion"
+policy:
+  allow_implicit_invocation: false

@@ -5,6 +5,12 @@ skills.
 
 | Skill | What it does |
 | --- | --- |
+| [do-pr](skills/do-pr/SKILL.md) | Review a PR with a pragmatic cross-model second opinion, post required-only human feedback, watch for updates, or take over and merge while preserving author credit. |
+| [do-triage](skills/do-triage/SKILL.md) | Read-only investigation of an issue, plan, user report, or screenshot with a second opinion; optionally drafts a human reply, files a bug, or splits into sub-issues. |
+| [do-fix](skills/do-fix/SKILL.md) | Root-cause, plan, review, fix, test, and land one or more issues in isolated worktrees with cross-model reviews. |
+| [do-audit](skills/do-audit/SKILL.md) | Deep codebase (`slop`), `tests-ci`, `agent-docs`, or `workflow` audit in a fresh worktree into reviewed stacked PRs (never auto-merged). |
+| [do-qa](skills/do-qa/SKILL.md) | End-user QA sweep across browsers, CLI, apps, Docker, plugins, and linked OS environments with a severity-ranked bug table. |
+| [do-release](skills/do-release/SKILL.md) | Verify changelog and contributor credits, bump version, tag and watch CI/release workflows, and optionally draft a launch post. |
 | [forge](skills/forge/SKILL.md) | Takes work from an issue to a merged change. An orchestrator gives each stage (spec, design, UX/UI, build, review, test) to a subagent, which can use a different model. |
 
 ## Install
@@ -24,6 +30,24 @@ npx skills@latest update -g
 ```
 
 To install one skill only, add `-s <skill>`.
+
+## do-*
+
+Explicitly invoked maintainer workflow skills (`disable-model-invocation: true`). Type `/do` in T3 Code or Claude Code
+(or `$do` in Codex, `/skill:do` in pi) to pick one:
+
+| Command | Common options |
+| --- | --- |
+| `do-pr <PR>` | `--reviewer <model>`, `--report-only`, `--deep`, `--takeover`, `--no-watch` |
+| `do-triage <issue or report>` | `--reviewer <model>`, `--draft-reply`, `--file-issue`, `--split` |
+| `do-fix <issue(s)>` | `--reviewer <model>`, `--pr-only`, `--merge`, `--linux`, `--no-browser` |
+| `do-audit <slop\|tests-ci\|agent-docs\|workflow>` | `--reviewer <model>`, `--stacked`, `--report-only` |
+| `do-qa [version or scope]` | `--surfaces <list>`, `--linux`, `--reviewer <model>`, `--fix-blockers` |
+| `do-release <version>` | `--dry-run`, `--tweet`, `--cleanup` |
+
+All six respect the active repository's `AGENTS.md`, `CONTRIBUTING.md`, and `CHANGELOG.md` conventions, default to a
+pragmatic second opinion from a different provider, and use `t3_environment_links` automatically when `--linux` or
+`--env <label>` is passed.
 
 ## forge
 

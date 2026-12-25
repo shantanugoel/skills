@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-audit"
+  short_description: "Deep slop, tests/CI, agent-docs, or workflow audit into reviewed PRs"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "do-qa"
+  short_description: "End-user QA sweep across surfaces and linked OSes with severity report"
+policy:
+  allow_implicit_invocation: false
