@@ -35,7 +35,8 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"with opus"`, `"
 5. **Act according to mode:**
    - **`--report-only`:** Return a concise, structured report (verdict first, ranked required findings, what was verified vs. not run) and stop.
    - **Changes required (standard mode):**
-     - Post one concise, warm, human-sounding review comment thanking the author (if external) and listing only the required changes. Avoid AI phrasing, filler, and walls of text.
+     - If the only remaining required change is very small and mechanical (e.g., adding a `CHANGELOG.md` entry/credit, a trivial conflict fix, or a tiny obvious tweak) and you have push access to the PR branch, handle it yourself instead of bouncing the PR back: apply it on top of the author's commits in an isolated worktree while preserving their commit authorship, run checks (and re-review with `--reviewer` if it touches code), push, wait for CI, and proceed to merge—mentioning the small touch-up briefly in the thank-you comment.
+     - For substantive changes (or if you cannot push to the PR branch), post one concise, warm, human-sounding review comment thanking the author (if external) and listing only the required changes. Avoid AI phrasing, filler, and walls of text.
      - Unless `--no-watch`, watch the PR (in T3 Code, call `watch_pull_request` and end your turn). When the author pushes updates, repeat steps 2–5 with a fresh second-opinion review.
    - **`--takeover`:**
      - Rebase the PR branch onto latest `origin/<default-branch>` in an isolated worktree.
@@ -45,4 +46,4 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"with opus"`, `"
    - **Ready to merge:**
      - If the change is user-facing and the repo keeps a `CHANGELOG.md`, verify an `[Unreleased]` line exists and credits external contributors per repo convention.
      - Ensure required CI checks pass; merge using the repo's normal merge strategy (preserving author credit).
-     - Post a short, human-sounding thank-you comment on the PR (mentioning any small fixes added on top if `--takeover`).
+     - Post a short, human-sounding thank-you comment on the PR (mentioning any small touch-ups added on top if you pushed commits to the PR).
