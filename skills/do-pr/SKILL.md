@@ -44,6 +44,6 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"with opus"`, `"
      - Run checks and re-review the final diff with `--reviewer`.
      - Push to the PR branch, wait for required CI checks to pass, then proceed to merge.
    - **Ready to merge:**
-     - If the change is user-facing and the repo keeps a `CHANGELOG.md`, verify an `[Unreleased]` line exists and credits external contributors per repo convention.
+     - If the repo keeps a `CHANGELOG.md`, verify contributor credit per repo convention: add an `[Unreleased]` bullet crediting external contributors for user-facing changes, or—if an external contributor's change is too small for its own bullet (e.g., docs, tests, refactors, minor fixes)—add them to a single-line `Other contributors:` list (`[Name](https://github.com/handle) (#123)`) without a description.
      - Ensure required CI checks pass; merge using the repo's normal merge strategy (preserving author credit).
      - Post a short, human-sounding thank-you comment on the PR (mentioning any small touch-ups added on top if you pushed commits to the PR).

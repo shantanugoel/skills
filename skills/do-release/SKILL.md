@@ -26,7 +26,7 @@ Accept equivalent plain-English overrides in the prompt (e.g., `"dry run first"`
    - Inspect merged commits/PRs since the previous release tag (`git log <last-tag>..HEAD`).
    - Audit `CHANGELOG.md`:
      - Every user-facing change has a plain-language entry (skip internal refactors/tests/fixes to unreleased work).
-     - Every external contributor whose PR shipped is credited per the repo's format.
+     - Every external contributor whose PR shipped is credited per the repo's format—either on their bullet, or (if the PR was too small for its own bullet) on a single-line `Other contributors:` entry with just their name/link and PR number (`[Name](https://github.com/handle) (#123)`).
    - If `--dry-run`, report readiness, any missing changelog/credit items, and stop.
 3. **Cut the release:**
    - Update version numbers everywhere the repo expects, roll `[Unreleased]` into the versioned `CHANGELOG.md` heading with date, and run quick validation/lockfile checks if required.
