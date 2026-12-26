@@ -6,7 +6,7 @@ skills.
 | Skill | What it does |
 | --- | --- |
 | [do-plan](skills/do-plan/SKILL.md) | Turn a new idea, major feature, or milestone into an owner-approved design, concise docs, and ordered umbrella/sub-issues with a cross-model pre-mortem. |
-| [do-pr](skills/do-pr/SKILL.md) | Review a PR with a pragmatic cross-model second opinion, post required-only human feedback, watch for updates, or take over and merge while preserving author credit. |
+| [do-pr](skills/do-pr/SKILL.md) | Decide whether a PR is safe, useful, and correct, then act: scan external code before running it, get a cross-model second opinion, and merge, take over, ask for changes or a split, or close it. |
 | [do-triage](skills/do-triage/SKILL.md) | Read-only investigation of an issue, plan, user report, or screenshot with a second opinion; optionally drafts a human reply, files a bug, or splits into sub-issues. |
 | [do-issue](skills/do-issue/SKILL.md) | Plan, review, build, test, and land a single issue (bug or feature), a batch of issues, or an umbrella/epic issue with sub-issues in isolated worktrees with cross-model reviews. |
 | [do-audit](skills/do-audit/SKILL.md) | Deep codebase (`slop`), `tests-ci`, `agent-docs`, or `workflow` audit in a fresh worktree into reviewed stacked PRs (never auto-merged). |
